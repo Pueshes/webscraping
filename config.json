@@ -1,0 +1,20 @@
+{
+  "GLOBAL": {
+    "initialDate": "2024-01-01"
+  },
+  "PATHS": {
+    "DIRS": {
+      "logDir": "data/logs",
+      "images": "data/images"
+    },
+    "FILES": {
+      "envFile": ".env"
+    }
+  },
+  "LOGGINGS": {
+    "level": "Info",
+    "filename": "app.log",
+    "filemode": "a",
+    "format": "%(asctime)s|%(levelname)s|%(name)s|%(filename)s|%(message)s"
+  }
+}

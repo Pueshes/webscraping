@@ -1,1 +1,15 @@
+# Archivos generador por paquetes
+*.egg-info/
+
+# Variables de entorno y virtual enviroments
 .env
+.venv
+
+# Cache
+__pycache__
+
+# Archivos de IDE
+.idea
+
+# logs
+*.log
