@@ -11,5 +11,8 @@ __pycache__
 # Archivos de IDE
 .idea
 
+# Data privada
+data/images
+
 # logs
 *.log
